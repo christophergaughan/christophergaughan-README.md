@@ -10,8 +10,6 @@ PhD in Chemical & Biochemical Engineering with expertise in:
 
 Currently building: RAG systems for biomedical literature analysis
 
-## Featured Projects
-[Let GitHub auto-populate your pinned repos]
 
 ## Skills
 **Computational Biology:** RNA-seq, protein modeling, molecular dynamics, antibody design
